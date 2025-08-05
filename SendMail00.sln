@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SendMail00", "SendMail00\SendMail00.csproj", "{D781FCA9-C41E-4D27-AC56-9843A946FBD5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D781FCA9-C41E-4D27-AC56-9843A946FBD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D781FCA9-C41E-4D27-AC56-9843A946FBD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D781FCA9-C41E-4D27-AC56-9843A946FBD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D781FCA9-C41E-4D27-AC56-9843A946FBD5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
